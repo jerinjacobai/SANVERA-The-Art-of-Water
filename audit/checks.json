@@ -1,0 +1,119 @@
+{
+  "accessibility": {
+    "/": [],
+    "/collections": [],
+    "/collections?view=list": [],
+    "/products/51-66101": [],
+    "/studio": [],
+    "/showroom": [],
+    "/water-lab": [],
+    "/materials": [],
+    "/projects": [],
+    "/shortlist": [],
+    "/contact": [],
+    "/experiences": [],
+    "/about": []
+  },
+  "timings": {
+    "/": {
+      "cls": 0,
+      "lcp": 328,
+      "transfer": 857903,
+      "navigation": 43
+    },
+    "/collections": {
+      "cls": 0.09019399707174232,
+      "lcp": 144,
+      "transfer": 707300,
+      "navigation": 32
+    },
+    "/collections?view=list": {
+      "cls": 0.16,
+      "lcp": 124,
+      "transfer": 749524,
+      "navigation": 21
+    },
+    "/products/51-66101": {
+      "cls": 0.10501464128843338,
+      "lcp": 156,
+      "transfer": 661430,
+      "navigation": 38
+    },
+    "/studio": {
+      "cls": 0.08926323667804789,
+      "lcp": 176,
+      "transfer": 1042821,
+      "navigation": 33
+    },
+    "/showroom": {
+      "cls": 0.03269216691068814,
+      "lcp": 144,
+      "transfer": 4208116,
+      "navigation": 27
+    },
+    "/water-lab": {
+      "cls": 0.025107979502196193,
+      "lcp": 116,
+      "transfer": 706389,
+      "navigation": 29
+    },
+    "/materials": {
+      "cls": 0,
+      "lcp": 136,
+      "transfer": 749182,
+      "navigation": 31
+    },
+    "/projects": {
+      "cls": 0.10427342606149342,
+      "lcp": 160,
+      "transfer": 847161,
+      "navigation": 39
+    },
+    "/shortlist": {
+      "cls": 0.02318824821290156,
+      "lcp": 216,
+      "transfer": 574125,
+      "navigation": 23
+    },
+    "/contact": {
+      "cls": 0,
+      "lcp": 124,
+      "transfer": 740815,
+      "navigation": 25
+    },
+    "/experiences": {
+      "cls": 0,
+      "lcp": 92,
+      "transfer": 983941,
+      "navigation": 24
+    },
+    "/about": {
+      "cls": 0,
+      "lcp": 96,
+      "transfer": 707309,
+      "navigation": 21
+    },
+    "slowHome": {
+      "cls": 1,
+      "lcp": 1516
+    }
+  },
+  "checks": [
+    "Reduced motion and keyboard skip",
+    "Context loss switches to image tour",
+    "No WebGL and product focus",
+    "Missing image fallback and drawing link",
+    "Design export control and consultation handoff",
+    "Collection and product comparison",
+    "Rapid route changes",
+    "Throttled home at 150 ms and 1.6 Mbps",
+    "Archive mount /experiences/golden",
+    "Archive mount /experiences/monograph",
+    "Archive mount /experiences/motion",
+    "Archive mount /experiences/hydro",
+    "Archive mount /?exp=1",
+    "Archive mount /?exp=2",
+    "Archive mount /?exp=3"
+  ],
+  "errors": []
+}

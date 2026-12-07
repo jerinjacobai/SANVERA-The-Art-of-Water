@@ -19,16 +19,10 @@ export const ProjectEnquirySection: React.FC<ProjectEnquirySectionProps> = ({ pr
   });
 
   const [submitted, setSubmitted] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
-    // Simulate high-end architectural dispatch
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setSubmitted(true);
-    }, 1000);
+    location.href = 'mailto:projects@sanvera.com?subject=Sanvera%20enquiry&body=' + encodeURIComponent(Object.entries(formData).map(([k,v])=>k+' - '+v).join('\n'));
+    setSubmitted(true);
   };
 
   const handleChange = (
@@ -80,10 +74,10 @@ export const ProjectEnquirySection: React.FC<ProjectEnquirySectionProps> = ({ pr
               <div className="p-12 border border-hair bg-void/50 flex flex-col items-center justify-center text-center">
                 <CheckCircle2 size={44} className="text-brass mb-6" />
                 <h3 className="editorial-title text-3xl sm:text-4xl text-ink">
-                  Enquiry Dispatched
+                  Email draft requested
                 </h3>
                 <p className="mt-4 text-mist font-light max-w-md leading-relaxed">
-                  Thank you, {formData.name}. Our architectural specification team will review your project requirements and prepare technical drawings within 24 hours.
+                  Send the draft in your email app. This demo does not send enquiries.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
@@ -211,10 +205,9 @@ export const ProjectEnquirySection: React.FC<ProjectEnquirySectionProps> = ({ pr
                 <div className="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                   <button
                     type="submit"
-                    disabled={isSubmitting}
                     className="group inline-flex items-center gap-4 px-10 py-5 rounded-full bg-gradient-to-r from-[#00808c] to-[#00a8b5] hover:from-[#00a8b5] hover:to-[#00c2d3] text-white shadow-xl shadow-[#00808c]/35 transition-all duration-500 ease-editorial text-xs uppercase tracking-widest2 font-semibold cursor-pointer"
                   >
-                    <span>{isSubmitting ? 'Transmitting...' : 'Start A Project'}</span>
+                    <span>Open email draft</span>
                     <ArrowRight size={16} className="group-hover:translate-x-1.5 transition-transform duration-500" />
                   </button>
 

@@ -1,0 +1,390 @@
+{
+  "log": [
+    [
+      false,
+      "arrival",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 801173,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "menu",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 801173,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "enter",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 857903,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "chapter2",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 857903,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "chapter3",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 1294347,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "chapter4",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 1294347,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "chapter5",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 1523873,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "chapter6",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 1645721,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "chapter7",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 1645721,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "chapter8",
+      {
+        "cls": 0,
+        "lcp": 340,
+        "overflow": 0,
+        "bytes": 1645721,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "showroom",
+      {
+        "cls": 0.031350308641975314,
+        "lcp": 180,
+        "overflow": 0,
+        "bytes": 2386337,
+        "webgl": true
+      }
+    ],
+    [
+      false,
+      "focus",
+      {
+        "cls": 0.0314422795801987,
+        "lcp": 180,
+        "overflow": 0,
+        "bytes": 2386637,
+        "webgl": true
+      }
+    ],
+    [
+      false,
+      "studio",
+      {
+        "cls": 0.07742148919753086,
+        "lcp": 148,
+        "overflow": 0,
+        "bytes": 37442,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "configured",
+      {
+        "cls": 0.07969174322434414,
+        "lcp": 148,
+        "overflow": 0,
+        "bytes": 124060,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "water",
+      {
+        "cls": 0.024555555555555556,
+        "lcp": 88,
+        "overflow": 0,
+        "bytes": 3874,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "rain",
+      {
+        "cls": 0.024555555555555556,
+        "lcp": 88,
+        "overflow": 0,
+        "bytes": 4174,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "orbit",
+      {
+        "cls": 0.024555555555555556,
+        "lcp": 88,
+        "overflow": 0,
+        "bytes": 77541,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "materials",
+      {
+        "cls": 0.033795042438271604,
+        "lcp": 116,
+        "overflow": 0,
+        "bytes": 89471,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "collections",
+      {
+        "cls": 0.0821929012345679,
+        "lcp": 128,
+        "overflow": 0,
+        "bytes": 3300,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "product",
+      {
+        "cls": 0.10212133487654321,
+        "lcp": 124,
+        "overflow": 0,
+        "bytes": 4200,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "projects",
+      {
+        "cls": 0,
+        "lcp": 96,
+        "overflow": 0,
+        "bytes": 22742,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "arrival",
+      {
+        "cls": 0,
+        "lcp": 220,
+        "overflow": 0,
+        "bytes": 1097077,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "menu",
+      {
+        "cls": 0,
+        "lcp": 220,
+        "overflow": 0,
+        "bytes": 1097077,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "enter",
+      {
+        "cls": 0,
+        "lcp": 220,
+        "overflow": 0,
+        "bytes": 1153807,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "showroom",
+      {
+        "cls": 0.0000460120528327456,
+        "lcp": 88,
+        "overflow": 0,
+        "bytes": 3051707,
+        "webgl": true
+      }
+    ],
+    [
+      true,
+      "focus",
+      {
+        "cls": 0.0000924774263830552,
+        "lcp": 88,
+        "overflow": 0,
+        "bytes": 3052007,
+        "webgl": true
+      }
+    ],
+    [
+      true,
+      "studio",
+      {
+        "cls": 0,
+        "lcp": 132,
+        "overflow": 0,
+        "bytes": 37442,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "configured",
+      {
+        "cls": 0,
+        "lcp": 1064,
+        "overflow": 0,
+        "bytes": 124060,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "water",
+      {
+        "cls": 0,
+        "lcp": 104,
+        "overflow": 0,
+        "bytes": 3874,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "rain",
+      {
+        "cls": 0,
+        "lcp": 104,
+        "overflow": 0,
+        "bytes": 4174,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "materials",
+      {
+        "cls": 0,
+        "lcp": 72,
+        "overflow": 0,
+        "bytes": 89471,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "collections",
+      {
+        "cls": 0,
+        "lcp": 80,
+        "overflow": 0,
+        "bytes": 3600,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "product",
+      {
+        "cls": 0,
+        "lcp": 64,
+        "overflow": 0,
+        "bytes": 4200,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "projects",
+      {
+        "cls": 0,
+        "lcp": 104,
+        "overflow": 0,
+        "bytes": 22742,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "landscape",
+      {
+        "cls": 0,
+        "lcp": 132,
+        "overflow": 0,
+        "bytes": 5100,
+        "webgl": false
+      }
+    ]
+  ],
+  "errors": []
+}
