@@ -39,6 +39,19 @@ const art = [
   'suite',
 ]
 const path = location.pathname.split('/')[1]
+function Brand() {
+  return (
+    <a className="brandHome" href="/" aria-label="Sanvera home">
+      <img
+        className="brand"
+        src="/images/sanvera-white.svg"
+        width="364"
+        height="229"
+        alt="Sanvera"
+      />
+    </a>
+  )
+}
 export default function Shell() {
   const count = useList().length,
     dialog = useRef<HTMLDialogElement>(null),
@@ -100,9 +113,7 @@ export default function Shell() {
         </a>
       )}
       <header className={'mast ' + (!path && !solid ? 'clear' : '')}>
-        <a href="/" aria-label="Sanvera home">
-          <img className="brand" src="/images/logo.png" alt="Sanvera" />
-        </a>
+        <Brand />
         <nav>
           {[0, 1, 2, 4, 5].map((i) => (
             <a
@@ -131,11 +142,12 @@ export default function Shell() {
           </button>
         </div>
       </header>
-      <dialog ref={dialog} className="menu">
-        <img src={pic(art[hover])} alt="" />
+      <dialog ref={dialog} className="menu" aria-label="Main menu">
+        <img loading="lazy" src={pic(art[hover])} alt="" />
         <button aria-label="Close menu" onClick={() => dialog.current?.close()}>
           <X />
         </button>
+        <Brand />
         <nav>
           {nav.map((n, i) => (
             <a
@@ -157,18 +169,16 @@ export default function Shell() {
       <main id="main" className={path ? 'inside' : ''}>
         <Suspense
           fallback={
-            <p className="page" role="status">
+            <span className="sr-only" role="status">
               Opening Sanvera…
-            </p>
+            </span>
           }
         >
           {page}
         </Suspense>
       </main>
       <footer>
-        <a href="/">
-          <img className="brand" src="/images/logo.png" alt="Sanvera home" />
-        </a>
+        <Brand />
         <a href="/collections?view=list">Product index</a>
         <a href="/shortlist">Shortlist ({count})</a>
         <a href="/contact">Project enquiry</a>

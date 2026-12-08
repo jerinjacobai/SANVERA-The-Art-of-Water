@@ -17,85 +17,85 @@
   "timings": {
     "/": {
       "cls": 0,
-      "lcp": 328,
-      "transfer": 857903,
-      "navigation": 43
+      "lcp": 232,
+      "transfer": 817283,
+      "navigation": 41
     },
     "/collections": {
-      "cls": 0.09019399707174232,
-      "lcp": 144,
-      "transfer": 707300,
-      "navigation": 32
+      "cls": 0,
+      "lcp": 124,
+      "transfer": 213765,
+      "navigation": 27
     },
     "/collections?view=list": {
-      "cls": 0.16,
-      "lcp": 124,
-      "transfer": 749524,
-      "navigation": 21
+      "cls": 0,
+      "lcp": 116,
+      "transfer": 255989,
+      "navigation": 26
     },
     "/products/51-66101": {
-      "cls": 0.10501464128843338,
-      "lcp": 156,
-      "transfer": 661430,
-      "navigation": 38
+      "cls": 0,
+      "lcp": 160,
+      "transfer": 167895,
+      "navigation": 27
     },
     "/studio": {
-      "cls": 0.08926323667804789,
-      "lcp": 176,
-      "transfer": 1042821,
+      "cls": 0,
+      "lcp": 160,
+      "transfer": 549284,
       "navigation": 33
     },
     "/showroom": {
-      "cls": 0.03269216691068814,
-      "lcp": 144,
-      "transfer": 4208116,
-      "navigation": 27
+      "cls": 0,
+      "lcp": 140,
+      "transfer": 3714583,
+      "navigation": 30
     },
     "/water-lab": {
-      "cls": 0.025107979502196193,
-      "lcp": 116,
-      "transfer": 706389,
+      "cls": 0,
+      "lcp": 104,
+      "transfer": 212856,
       "navigation": 29
     },
     "/materials": {
       "cls": 0,
-      "lcp": 136,
-      "transfer": 749182,
-      "navigation": 31
+      "lcp": 108,
+      "transfer": 255647,
+      "navigation": 24
     },
     "/projects": {
-      "cls": 0.10427342606149342,
-      "lcp": 160,
-      "transfer": 847161,
+      "cls": 0,
+      "lcp": 164,
+      "transfer": 353623,
       "navigation": 39
     },
     "/shortlist": {
-      "cls": 0.02318824821290156,
-      "lcp": 216,
-      "transfer": 574125,
-      "navigation": 23
+      "cls": 0,
+      "lcp": 272,
+      "transfer": 80587,
+      "navigation": 41
     },
     "/contact": {
       "cls": 0,
-      "lcp": 124,
-      "transfer": 740815,
-      "navigation": 25
+      "lcp": 152,
+      "transfer": 247277,
+      "navigation": 37
     },
     "/experiences": {
       "cls": 0,
-      "lcp": 92,
-      "transfer": 983941,
-      "navigation": 24
+      "lcp": 116,
+      "transfer": 490403,
+      "navigation": 36
     },
     "/about": {
       "cls": 0,
-      "lcp": 96,
-      "transfer": 707309,
-      "navigation": 21
+      "lcp": 164,
+      "transfer": 213771,
+      "navigation": 28
     },
     "slowHome": {
-      "cls": 1,
-      "lcp": 1516
+      "cls": 0,
+      "lcp": 1512
     }
   },
   "checks": [

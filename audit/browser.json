@@ -5,9 +5,31 @@
       "arrival",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 248,
         "overflow": 0,
-        "bytes": 801173,
+        "bytes": 760553,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "footer",
+      {
+        "cls": 0,
+        "lcp": 1212,
+        "overflow": 0,
+        "bytes": 1111927,
+        "webgl": false
+      }
+    ],
+    [
+      false,
+      "approach",
+      {
+        "cls": 0,
+        "lcp": 1212,
+        "overflow": 0,
+        "bytes": 1168657,
         "webgl": false
       }
     ],
@@ -16,9 +38,9 @@
       "menu",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 801173,
+        "bytes": 1168657,
         "webgl": false
       }
     ],
@@ -27,9 +49,9 @@
       "enter",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 857903,
+        "bytes": 1168657,
         "webgl": false
       }
     ],
@@ -38,9 +60,9 @@
       "chapter2",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 857903,
+        "bytes": 1168657,
         "webgl": false
       }
     ],
@@ -49,9 +71,9 @@
       "chapter3",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 1294347,
+        "bytes": 1605101,
         "webgl": false
       }
     ],
@@ -60,9 +82,9 @@
       "chapter4",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 1294347,
+        "bytes": 1605101,
         "webgl": false
       }
     ],
@@ -71,9 +93,9 @@
       "chapter5",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 1523873,
+        "bytes": 1605101,
         "webgl": false
       }
     ],
@@ -82,9 +104,9 @@
       "chapter6",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 1645721,
+        "bytes": 1605101,
         "webgl": false
       }
     ],
@@ -93,9 +115,9 @@
       "chapter7",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 1645721,
+        "bytes": 1605101,
         "webgl": false
       }
     ],
@@ -104,9 +126,9 @@
       "chapter8",
       {
         "cls": 0,
-        "lcp": 340,
+        "lcp": 1212,
         "overflow": 0,
-        "bytes": 1645721,
+        "bytes": 1605101,
         "webgl": false
       }
     ],
@@ -114,10 +136,10 @@
       false,
       "showroom",
       {
-        "cls": 0.031350308641975314,
-        "lcp": 180,
+        "cls": 0,
+        "lcp": 160,
         "overflow": 0,
-        "bytes": 2386337,
+        "bytes": 2386342,
         "webgl": true
       }
     ],
@@ -125,10 +147,10 @@
       false,
       "focus",
       {
-        "cls": 0.0314422795801987,
-        "lcp": 180,
+        "cls": 0.00010701674891760976,
+        "lcp": 160,
         "overflow": 0,
-        "bytes": 2386637,
+        "bytes": 2386642,
         "webgl": true
       }
     ],
@@ -136,10 +158,10 @@
       false,
       "studio",
       {
-        "cls": 0.07742148919753086,
-        "lcp": 148,
+        "cls": 0,
+        "lcp": 164,
         "overflow": 0,
-        "bytes": 37442,
+        "bytes": 37146,
         "webgl": false
       }
     ],
@@ -147,10 +169,10 @@
       false,
       "configured",
       {
-        "cls": 0.07969174322434414,
-        "lcp": 148,
+        "cls": 0.002270254026813272,
+        "lcp": 164,
         "overflow": 0,
-        "bytes": 124060,
+        "bytes": 123764,
         "webgl": false
       }
     ],
@@ -158,10 +180,10 @@
       false,
       "water",
       {
-        "cls": 0.024555555555555556,
-        "lcp": 88,
+        "cls": 0,
+        "lcp": 124,
         "overflow": 0,
-        "bytes": 3874,
+        "bytes": 3578,
         "webgl": false
       }
     ],
@@ -169,10 +191,10 @@
       false,
       "rain",
       {
-        "cls": 0.024555555555555556,
-        "lcp": 88,
+        "cls": 0,
+        "lcp": 124,
         "overflow": 0,
-        "bytes": 4174,
+        "bytes": 3878,
         "webgl": false
       }
     ],
@@ -180,10 +202,10 @@
       false,
       "orbit",
       {
-        "cls": 0.024555555555555556,
-        "lcp": 88,
+        "cls": 0,
+        "lcp": 124,
         "overflow": 0,
-        "bytes": 77541,
+        "bytes": 77246,
         "webgl": false
       }
     ],
@@ -191,10 +213,10 @@
       false,
       "materials",
       {
-        "cls": 0.033795042438271604,
-        "lcp": 116,
+        "cls": 0,
+        "lcp": 80,
         "overflow": 0,
-        "bytes": 89471,
+        "bytes": 89174,
         "webgl": false
       }
     ],
@@ -202,10 +224,10 @@
       false,
       "collections",
       {
-        "cls": 0.0821929012345679,
-        "lcp": 128,
+        "cls": 0,
+        "lcp": 116,
         "overflow": 0,
-        "bytes": 3300,
+        "bytes": 2700,
         "webgl": false
       }
     ],
@@ -213,10 +235,10 @@
       false,
       "product",
       {
-        "cls": 0.10212133487654321,
-        "lcp": 124,
+        "cls": 0,
+        "lcp": 112,
         "overflow": 0,
-        "bytes": 4200,
+        "bytes": 3900,
         "webgl": false
       }
     ],
@@ -225,9 +247,9 @@
       "projects",
       {
         "cls": 0,
-        "lcp": 96,
+        "lcp": 156,
         "overflow": 0,
-        "bytes": 22742,
+        "bytes": 22442,
         "webgl": false
       }
     ],
@@ -236,9 +258,31 @@
       "arrival",
       {
         "cls": 0,
-        "lcp": 220,
+        "lcp": 288,
         "overflow": 0,
-        "bytes": 1097077,
+        "bytes": 1056457,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "footer",
+      {
+        "cls": 0,
+        "lcp": 1292,
+        "overflow": 0,
+        "bytes": 1407831,
+        "webgl": false
+      }
+    ],
+    [
+      true,
+      "approach",
+      {
+        "cls": 0,
+        "lcp": 1292,
+        "overflow": 0,
+        "bytes": 1464561,
         "webgl": false
       }
     ],
@@ -247,9 +291,9 @@
       "menu",
       {
         "cls": 0,
-        "lcp": 220,
+        "lcp": 1292,
         "overflow": 0,
-        "bytes": 1097077,
+        "bytes": 1464561,
         "webgl": false
       }
     ],
@@ -258,9 +302,9 @@
       "enter",
       {
         "cls": 0,
-        "lcp": 220,
+        "lcp": 1292,
         "overflow": 0,
-        "bytes": 1153807,
+        "bytes": 1464561,
         "webgl": false
       }
     ],
@@ -268,10 +312,10 @@
       true,
       "showroom",
       {
-        "cls": 0.0000460120528327456,
-        "lcp": 88,
+        "cls": 0,
+        "lcp": 100,
         "overflow": 0,
-        "bytes": 3051707,
+        "bytes": 2822486,
         "webgl": true
       }
     ],
@@ -279,10 +323,10 @@
       true,
       "focus",
       {
-        "cls": 0.0000924774263830552,
-        "lcp": 88,
+        "cls": 0.0000464653735503096,
+        "lcp": 100,
         "overflow": 0,
-        "bytes": 3052007,
+        "bytes": 2822786,
         "webgl": true
       }
     ],
@@ -291,9 +335,9 @@
       "studio",
       {
         "cls": 0,
-        "lcp": 132,
+        "lcp": 116,
         "overflow": 0,
-        "bytes": 37442,
+        "bytes": 37146,
         "webgl": false
       }
     ],
@@ -302,9 +346,9 @@
       "configured",
       {
         "cls": 0,
-        "lcp": 1064,
+        "lcp": 1060,
         "overflow": 0,
-        "bytes": 124060,
+        "bytes": 123764,
         "webgl": false
       }
     ],
@@ -315,7 +359,7 @@
         "cls": 0,
         "lcp": 104,
         "overflow": 0,
-        "bytes": 3874,
+        "bytes": 3578,
         "webgl": false
       }
     ],
@@ -326,7 +370,7 @@
         "cls": 0,
         "lcp": 104,
         "overflow": 0,
-        "bytes": 4174,
+        "bytes": 3878,
         "webgl": false
       }
     ],
@@ -335,9 +379,9 @@
       "materials",
       {
         "cls": 0,
-        "lcp": 72,
+        "lcp": 76,
         "overflow": 0,
-        "bytes": 89471,
+        "bytes": 89174,
         "webgl": false
       }
     ],
@@ -346,7 +390,7 @@
       "collections",
       {
         "cls": 0,
-        "lcp": 80,
+        "lcp": 104,
         "overflow": 0,
         "bytes": 3600,
         "webgl": false
@@ -357,7 +401,7 @@
       "product",
       {
         "cls": 0,
-        "lcp": 64,
+        "lcp": 96,
         "overflow": 0,
         "bytes": 4200,
         "webgl": false
@@ -368,7 +412,7 @@
       "projects",
       {
         "cls": 0,
-        "lcp": 104,
+        "lcp": 108,
         "overflow": 0,
         "bytes": 22742,
         "webgl": false
@@ -379,7 +423,7 @@
       "landscape",
       {
         "cls": 0,
-        "lcp": 132,
+        "lcp": 148,
         "overflow": 0,
         "bytes": 5100,
         "webgl": false

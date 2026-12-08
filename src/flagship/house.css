@@ -112,9 +112,22 @@ html:has(.house) {
   background: linear-gradient(#04101166, transparent);
 }
 .brand {
-  width: 148px;
-  height: auto;
-  filter: brightness(0) invert(1);
+  width: auto;
+  height: calc(var(--bar) - 20px);
+  max-width: none;
+}
+.house footer .brand {
+  height: 76px;
+}
+.menu .brandHome {
+  position: absolute;
+  top: 10px;
+  left: var(--pad);
+  z-index: 2;
+  filter: drop-shadow(0 1px 6px #001719cc);
+}
+.house main {
+  min-height: 100svh;
 }
 .mast nav,
 .tools,
@@ -873,9 +886,6 @@ body[data-storage='unavailable'] .house:after {
     gap: 15px;
     font-size: 13px;
   }
-  .brand {
-    width: 120px;
-  }
   .tools {
     gap: 5px;
   }
@@ -1016,8 +1026,8 @@ body[data-storage='unavailable'] .house:after {
     --pad: 6vw;
     --bar: 66px;
   }
-  .brand {
-    width: 112px;
+  .house footer .brand {
+    height: 60px;
   }
   .tools span {
     display: none;
